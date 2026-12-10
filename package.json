@@ -1,0 +1,16 @@
+{
+  "name": "dropsync-app",
+  "version": "1.0.0",
+  "description": "DropSync — DSers/AutoDS-style dropshipping automation (CJ Dropshipping + AliExpress) for Shopify stores. Phase 1.",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.14.0",
+    "express": "^4.19.2"
+  }
+}
